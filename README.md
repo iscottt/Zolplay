@@ -18,7 +18,3 @@ This repo contains the code for the official website of Zolplay.
 
 ## Set up local environment
 
-```bash
-pnpm i
-pnpm dev
-```
